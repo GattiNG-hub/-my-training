@@ -1,6 +1,6 @@
 # My Training — Avatar definitivo
 
-Uomo maturo, calvo, barba bianca corta e curata, corporatura robusta naturale, maglietta antracite, pantaloni sportivi scuri, scarpe stabili. Stesso modello per tutte le animazioni. GLB con scheletro umano compatibile Mixamo, materiali PBR, barba integrata nella mesh o associata alla testa. Nessun costo di licenza; verificare licenza di modello e animazioni prima della pubblicazione.
+Uomo di circa 50 anni, non anziano, calvo, barba bianca corta e curata, corporatura robusta naturale, maglietta antracite, pantaloni sportivi scuri, scarpe stabili. Stesso modello per tutte le animazioni. GLB con scheletro umano compatibile Mixamo, materiali PBR, barba integrata nella mesh o associata alla testa. Nessun costo di licenza; verificare licenza di modello e animazioni prima della pubblicazione.
 
 ## Animazioni da produrre e verificare
 - Riscaldamento: marcia controllata sul posto.
